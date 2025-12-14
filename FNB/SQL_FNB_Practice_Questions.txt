@@ -1,0 +1,31 @@
+SQL PRACTICE QUESTIONS – F&B DATABASE
+
+1. Display customer_id as id and customer_name as name from the customers table.
+
+2. Display product_name and price (use alias product_price) from the products table.
+
+3. Display the list of unique cities from the customers table.
+
+4. Display distinct category_id values from the products table.
+
+5. Display all customer data where the city is Jakarta.
+
+6. Display product_name and price for products with price greater than 30.
+
+7. Display product_name and price sorted from the highest price to the lowest price.
+
+8. Display the 3 cheapest products.
+
+9. Display the lowest product price.
+
+10. Count the total number of customers.
+
+11. Display the average product price.
+
+12. Display customers whose names start with the letter A.
+
+13. Display products that contain the word "Chicken" in the product name.
+
+14. Display products with category_id 1 or 2.
+
+15. Display customer names who have ever made an order.
